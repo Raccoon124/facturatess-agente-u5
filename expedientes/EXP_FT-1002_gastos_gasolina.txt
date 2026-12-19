@@ -1,0 +1,19 @@
+EXPEDIENTE FISCAL SINTÉTICO: EXP_FT-1002_gastos_gasolina.txt
+================================================================
+Cliente / Folio: FT-1002
+Nombre sintético: Mariana Ruiz
+RFC sintético: RUMA880512YYY
+Régimen fiscal: 612 - Personas Físicas con Actividades Empresariales y Profesionales (PFAE)
+Plan FacturaTess: Autónomo Pro · Estatus: Activo
+
+COMPROBANTES POR AUDITAR:
+1. Ticket Gasolinera Centro #4419
+   - Monto: $850.00 MXN
+   - Forma de pago reportada: 01 - Efectivo
+   - CFDI recibido: Sí (RFC correcto, Uso G03)
+   - Observación pendiente: Validar regla de combustible en efectivo.
+2. Recibo Telefonía Empresarial #9902
+   - Monto: $2,450.00 MXN
+   - Forma de pago reportada: 03 - Transferencia electrónica
+   - CFDI recibido: Sí (RFC correcto, Uso G03)
+   - Estatus: Pendiente de dictamen contable.

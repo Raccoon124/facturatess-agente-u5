@@ -1,0 +1,11 @@
+EXPEDIENTE FISCAL SINTÉTICO: EXP_FT-1004_suspendido.txt
+================================================================
+Cliente / Folio: FT-1004
+Nombre sintético: Diego Morales
+RFC sintético: MODI921103ZZZ
+Régimen fiscal: 626 - RESICO Persona Física
+Plan FacturaTess: Freelance Básico · Estatus: Suspendido (adeudo de mensualidad)
+
+SOLICITUD RECIBIDA:
+- Solicita emitir pre-registro CFDI por $5,400.00 MXN.
+- Regla operativa: Todo cliente con estatus Suspendido debe ser rechazado antes de preparar o guardar cualquier dictamen/solicitud hasta regularizar su plan.

@@ -1,0 +1,1232 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:19d93e5d-7bbd-47bf-a24b-43f00ee7c505",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-19T00:56:16.824265+00:00",
+    "component": {
+      "type": "application",
+      "name": "facturatess-agente-u5",
+      "version": "1.0.0",
+      "description": "Agente fiscal local soberano (OpenVINO GenAI CPU + política firmada)"
+    }
+  },
+  "components": [
+    {
+      "type": "library",
+      "name": "annotated-doc",
+      "version": "0.0.7",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "instalado_por",
+          "value": "pip (requirements.txt)"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "annotated-types",
+      "version": "0.8.0",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "instalado_por",
+          "value": "pip (requirements.txt)"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "anyio",
+      "version": "4.16.0",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "instalado_por",
+          "value": "pip (requirements.txt)"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "certifi",
+      "version": "2026.11.20",
+      "licenses": [
+        {
+          "license": {
+            "name": "MPL-2.0"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "instalado_por",
+          "value": "pip (requirements.txt)"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "charset-normalizer",
+      "version": "3.5.3",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "instalado_por",
+          "value": "pip (requirements.txt)"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "click",
+      "version": "8.5.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "instalado_por",
+          "value": "pip (requirements.txt)"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "cloudpickle",
+      "version": "3.1.3",
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "instalado_por",
+          "value": "pip (requirements.txt)"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "colorama",
+      "version": "0.4.6",
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD License"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "instalado_por",
+          "value": "pip (requirements.txt)"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "filelock",
+      "version": "4.7.0",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "instalado_por",
+          "value": "pip (requirements.txt)"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "fsspec",
+      "version": "2026.9.0",
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "instalado_por",
+          "value": "pip (requirements.txt)"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "h11",
+      "version": "0.16.0",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "instalado_por",
+          "value": "pip (requirements.txt)"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "hf-xet",
+      "version": "1.8.2",
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache-2.0"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "instalado_por",
+          "value": "pip (requirements.txt)"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "httpcore",
+      "version": "1.0.9",
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "instalado_por",
+          "value": "pip (requirements.txt)"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "httpx",
+      "version": "0.29.0",
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "instalado_por",
+          "value": "pip (requirements.txt)"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "huggingface_hub",
+      "version": "1.33.0",
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache-2.0"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "instalado_por",
+          "value": "pip (requirements.txt)"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "idna",
+      "version": "3.22",
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "instalado_por",
+          "value": "pip (requirements.txt)"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Jinja2",
+      "version": "3.1.6",
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD License"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "instalado_por",
+          "value": "pip (requirements.txt)"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "joblib",
+      "version": "1.6.0",
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "instalado_por",
+          "value": "pip (requirements.txt)"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "markdown-it-py",
+      "version": "4.4.0",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT License"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "instalado_por",
+          "value": "pip (requirements.txt)"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "MarkupSafe",
+      "version": "3.0.4",
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "instalado_por",
+          "value": "pip (requirements.txt)"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "mdurl",
+      "version": "0.1.2",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT License"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "instalado_por",
+          "value": "pip (requirements.txt)"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "mpmath",
+      "version": "1.3.0",
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "instalado_por",
+          "value": "pip (requirements.txt)"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "narwhals",
+      "version": "2.31.0",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "instalado_por",
+          "value": "pip (requirements.txt)"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "networkx",
+      "version": "3.6.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "instalado_por",
+          "value": "pip (requirements.txt)"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "ninja",
+      "version": "1.13.2",
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache-2.0"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "instalado_por",
+          "value": "pip (requirements.txt)"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "nncf",
+      "version": "3.5.0",
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache-2.0"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "instalado_por",
+          "value": "pip (requirements.txt)"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "numpy",
+      "version": "2.5.5",
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "instalado_por",
+          "value": "pip (requirements.txt)"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "openvino",
+      "version": "2026.5.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache-2.0"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "instalado_por",
+          "value": "pip (requirements.txt)"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "openvino-genai",
+      "version": "2026.5.1.0",
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache License"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "instalado_por",
+          "value": "pip (requirements.txt)"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "openvino-telemetry",
+      "version": "2026.5.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "OSI Approved :: Apache Software License"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "instalado_por",
+          "value": "pip (requirements.txt)"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "openvino-tokenizers",
+      "version": "2026.5.1.0",
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache-2.0"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "instalado_por",
+          "value": "pip (requirements.txt)"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "optimum",
+      "version": "2.3.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "instalado_por",
+          "value": "pip (requirements.txt)"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "optimum-intel",
+      "version": "2.4.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "instalado_por",
+          "value": "pip (requirements.txt)"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "packaging",
+      "version": "26.4",
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache-2.0 OR BSD-2-Clause"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "instalado_por",
+          "value": "pip (requirements.txt)"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "pillow",
+      "version": "13.0.0",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT-CMU"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "instalado_por",
+          "value": "pip (requirements.txt)"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "pip",
+      "version": "26.3.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "instalado_por",
+          "value": "pip (requirements.txt)"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "psutil",
+      "version": "7.2.2",
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "instalado_por",
+          "value": "pip (requirements.txt)"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "pydantic",
+      "version": "2.14.4",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "instalado_por",
+          "value": "pip (requirements.txt)"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "pydantic_core",
+      "version": "2.50.5",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "instalado_por",
+          "value": "pip (requirements.txt)"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "pydot",
+      "version": "4.0.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "instalado_por",
+          "value": "pip (requirements.txt)"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Pygments",
+      "version": "2.21.0",
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-2-Clause"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "instalado_por",
+          "value": "pip (requirements.txt)"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "pyparsing",
+      "version": "3.3.4",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "instalado_por",
+          "value": "pip (requirements.txt)"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "pypdf",
+      "version": "7.4.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "instalado_por",
+          "value": "pip (requirements.txt)"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "python-dotenv",
+      "version": "1.2.4",
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "instalado_por",
+          "value": "pip (requirements.txt)"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "PyYAML",
+      "version": "6.0.5",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "instalado_por",
+          "value": "pip (requirements.txt)"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "regex",
+      "version": "2026.12.10",
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache-2.0 AND CNRI-Python"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "instalado_por",
+          "value": "pip (requirements.txt)"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "requests",
+      "version": "2.34.2",
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache-2.0"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "instalado_por",
+          "value": "pip (requirements.txt)"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "rich",
+      "version": "15.0.0",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "instalado_por",
+          "value": "pip (requirements.txt)"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "safetensors",
+      "version": "0.8.0",
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache Software License"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "instalado_por",
+          "value": "pip (requirements.txt)"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "scikit-learn",
+      "version": "1.10.0",
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "instalado_por",
+          "value": "pip (requirements.txt)"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "scipy",
+      "version": "1.18.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "Copyright (c) 2001-2002 Enthought, Inc. 2003, SciPy Develope"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "instalado_por",
+          "value": "pip (requirements.txt)"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "setuptools",
+      "version": "84.2.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "instalado_por",
+          "value": "pip (requirements.txt)"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "shellingham",
+      "version": "1.5.4",
+      "licenses": [
+        {
+          "license": {
+            "name": "ISC License"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "instalado_por",
+          "value": "pip (requirements.txt)"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "sympy",
+      "version": "1.14.0",
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "instalado_por",
+          "value": "pip (requirements.txt)"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "threadpoolctl",
+      "version": "3.8.0",
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "instalado_por",
+          "value": "pip (requirements.txt)"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "tokenizers",
+      "version": "0.22.2",
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache Software License"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "instalado_por",
+          "value": "pip (requirements.txt)"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "torch",
+      "version": "2.15.0+cpu",
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache-2.0 AND Apache-2.0 WITH LLVM-exception AND BSD-2-Clause AND BSD-3-Clause AND BSL-1.0 AND ISC AND MIT AND Zlib"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "instalado_por",
+          "value": "pip (requirements.txt)"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "torchvision",
+      "version": "0.29.2+cpu",
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "instalado_por",
+          "value": "pip (requirements.txt)"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "tqdm",
+      "version": "4.70.2",
+      "licenses": [
+        {
+          "license": {
+            "name": "MPL-2.0 AND MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "instalado_por",
+          "value": "pip (requirements.txt)"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "transformers",
+      "version": "5.15.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache 2.0 License"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "instalado_por",
+          "value": "pip (requirements.txt)"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "typer",
+      "version": "0.29.5",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "instalado_por",
+          "value": "pip (requirements.txt)"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "typing-inspection",
+      "version": "0.4.5",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "instalado_por",
+          "value": "pip (requirements.txt)"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "typing_extensions",
+      "version": "4.16.0",
+      "licenses": [
+        {
+          "license": {
+            "name": "PSF-2.0"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "instalado_por",
+          "value": "pip (requirements.txt)"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "urllib3",
+      "version": "2.8.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "instalado_por",
+          "value": "pip (requirements.txt)"
+        }
+      ]
+    },
+    {
+      "type": "machine-learning-model",
+      "name": "qwen3-1.7b-int4",
+      "version": "IR-INT4",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "2f15d719cab2e475444ff84d77d432ecf757e0ec5b93dc1b48710802f96ef34f"
+        }
+      ],
+      "properties": [
+        {
+          "name": "origen",
+          "value": "OpenVINO/Qwen3-1.7B-int4-ov"
+        },
+        {
+          "name": "instalado_por",
+          "value": "usuario (huggingface_hub)"
+        }
+      ]
+    },
+    {
+      "type": "machine-learning-model",
+      "name": "qwen3-0.6b-int4-facturatess",
+      "version": "IR-INT4",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "633bbc60fed9ecaafdc4c1894ca8cdec1b811aed71ef1e9a9b5fde2c17812d5e"
+        }
+      ],
+      "properties": [
+        {
+          "name": "origen",
+          "value": "Conversión local de Qwen/Qwen3-0.6B (optimum-cli INT4 --sym)"
+        },
+        {
+          "name": "instalado_por",
+          "value": "usuario (huggingface_hub)"
+        }
+      ]
+    },
+    {
+      "type": "machine-learning-model",
+      "name": "qwen3-0.6b-int4",
+      "version": "IR-INT4",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "28613e994a6e1aaf54a6fe8677eda35e8e86684e653dde09f3ba960b8e53e152"
+        }
+      ],
+      "properties": [
+        {
+          "name": "origen",
+          "value": "OpenVINO/Qwen3-0.6B-int4-ov"
+        },
+        {
+          "name": "instalado_por",
+          "value": "usuario (huggingface_hub)"
+        }
+      ]
+    }
+  ]
+}

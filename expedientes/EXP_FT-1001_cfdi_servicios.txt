@@ -1,0 +1,16 @@
+EXPEDIENTE FISCAL SINTÉTICO: EXP_FT-1001_cfdi_servicios.txt
+================================================================
+Cliente / Folio: FT-1001
+Nombre sintético: Carlos Gómez
+RFC sintético: GOCA900101XXX
+Régimen fiscal: 626 - Régimen Simplificado de Confianza (RESICO Persona Física)
+Plan FacturaTess: Autónomo Pro · Estatus: Activo
+e.firma vigente hasta: 2027-08-15 · Buzón tributario: Habilitado
+
+OPERACIÓN SOLICITADA (PERIODO OCTUBRE 2026):
+- Receptor: Agencia Digital Norte S.A. de C.V. (Persona Moral)
+- Concepto: Servicios profesionales de diseño web y consultoría técnica
+- Subtotal base: $12,000.00 MXN
+- Uso CFDI: G03 (Gastos en general)
+- Forma de pago: 03 - Transferencia electrónica de fondos
+- Notas: Verificar retenciones obligatorias de RESICO Persona Física a Persona Moral (1.25% ISR y 10.667% IVA) y preparar borrador para dictamen humano.

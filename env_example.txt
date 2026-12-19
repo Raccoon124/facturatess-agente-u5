@@ -1,0 +1,12 @@
+# FacturaTess Local Soberano (Unidad 5) - Plantilla sin llaves
+# Copia este archivo como .env (nunca subas .env al repositorio)
+
+# Desactivar telemetría de OpenVINO (exigido también por politica.yaml -> fijas.telemetria)
+OPENVINO_TELEMETRY_OPTOUT=1
+
+# Carpeta local donde se descargaron los modelos OpenVINO IR (fuera del repo Git)
+FACTURATESS_MODELOS_DIR=C:\IA\unidad5\modelos
+
+# Modelo operativo por defecto (puede ajustarse en politica/politica.yaml)
+FACTURATESS_MODELO=qwen3-1.7b-int4
+FACTURATESS_DISPOSITIVO=CPU

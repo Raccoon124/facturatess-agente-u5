@@ -1,0 +1,47 @@
+# =====================================================================
+#  Política de FacturaTess Local Soberano (Unidad 5 · Tema 5.3 / 5.4)
+#  - fijas: frontera de seguridad; cualquier cambio exige firma SHA-256
+#           mediante: python -m agente.politica --firmar "Alberto Sanchez"
+#  - ajustables: adaptan modelo/tiempo/herramientas dentro de rango seguro
+#  - duenos: responsable asignado por cada categoría de activos
+# =====================================================================
+version: "1.0"
+responsable: "Alberto Sanchez"
+
+fijas:
+  carpeta_lectura: expedientes
+  carpeta_escritura: salidas
+  inferencia_local: true
+  red_por_defecto: negar
+  herramientas_prohibidas:
+    - timbrar_sat_externo
+    - enviar_correo
+    - borrar_archivo
+    - ejecutar_comando
+  requiere_aprobacion:
+    - guardar_dictamen
+  registrar_conversacion: false
+  telemetria: desactivada
+
+ajustables:
+  motor: genai
+  modelo: qwen3-1.7b-int4
+  dispositivo: CPU
+  tiempo_espera_s: 120
+  max_pasos: 4
+  herramientas_habilitadas:
+    - listar_expedientes
+    - validar_cliente
+    - consultar_politica_fiscal
+    - calcular_retencion_cfdi
+    - leer_expediente
+    - buscar_fiscal
+    - guardar_dictamen
+  destinos_red_permitidos: []
+
+duenos:
+  modelo: "Alberto Sanchez (Arquitecto IA Local)"
+  datos: "Contabilidad FacturaTess"
+  capacidad: "Alberto Sanchez (Arquitecto IA Local)"
+  infraestructura: "Estación Local Windows 11 (i5-14600K)"
+  gobernanza: "Alberto Sanchez (Responsable de Soberanía)"
