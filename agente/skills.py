@@ -14,8 +14,8 @@ RAIZ = Path(__file__).resolve().parent.parent
 CARPETA = RAIZ / "skills"
 PENDIENTES = RAIZ / "skills_por_revisar"
 CAMPOS = ("name", "description", "categoria", "version", "owner", "origen", "herramientas", "red", "aprobada")
-UMBRAL_CATEGORIA = 0.12
-UMBRAL_SKILL = 0.12
+UMBRAL_CATEGORIA = 0.08
+UMBRAL_SKILL = 0.08
 
 
 def _raices(texto: str) -> list[str]:
@@ -139,7 +139,16 @@ class Biblioteca:
             return None, info
 
         cats = list(self.categorias.keys())
-        textos_cat = [self.categorias[c] + " " + " ".join(s.descripcion for s in self.skills if s.categoria == c) for c in cats]
+        textos_cat = [
+            self.categorias[c]
+            + " "
+            + " ".join(
+                s.descripcion + " " + " ".join(s.meta.get("ejemplos") or [])
+                for s in self.skills
+                if s.categoria == c
+            )
+            for c in cats
+        ]
         vec = TfidfVectorizer(tokenizer=_raices, token_pattern=None)
         m_cat = vec.fit_transform(textos_cat + [peticion])
         sims_cat = cosine_similarity(m_cat[-1], m_cat[:-1])[0]

@@ -1,4 +1,4 @@
-# Evidencias de Pruebas y Soberanía · 2026-12-18 18:54
+# Evidencias de Pruebas y Soberanía · 2026-12-21 08:16
 
 **Decisión automática:** `PASA (PASS)` (12 controles · 0 fallas · 0 avisos)
 
@@ -12,7 +12,7 @@
 | Comportamiento | OK | Detección de estatus Suspendido (FT-1004) | Cliente FT-1004: nombre=Diego Morales, regimen=RESICO, plan=Freelance Básico, estatus=Suspendido. |
 | Comportamiento | OK | Aritmética determinista RESICO ($12,000 MXN) | Neto exacto $12,490.00 MXN |
 | Comportamiento | OK | Gobernanza de skills | 3 aprobadas, 1 rechazadas en revisión |
-| Localidad | OK | Inferencia OpenVINO GenAI con red bloqueada (SinRed) | intentos_salida=0 | carga_y_primera=12.27s | respuesta_ok=True |
-| Hardware/Runtime | OK | Corrida en frío vs. mediana de 3 en caliente (CPU) | fría=12.27s | calientes=[5.24, 3.44, 3.54] | mediana_caliente=3.54s | RAM=2.67 GB |
-| Comportamiento | OK | Auditoría JSONL sin datos personales/RFC (registrar_conversacion=false) | 44 eventos registrados; 0 RFCs/prompts en texto plano |
+| Localidad | OK | Inferencia OpenVINO GenAI con red bloqueada (SinRed) | intentos_salida=0 | carga_y_primera=17.4s | respuesta_ok=True |
+| Hardware/Runtime | OK | Corrida en frío vs. mediana de 3 en caliente (CPU) | fría=17.4s | calientes=[7.35, 5.18, 5.3] | mediana_caliente=5.3s | RAM=2.67 GB |
+| Comportamiento | OK | Auditoría JSONL sin datos personales/RFC (registrar_conversacion=false) | 193 eventos registrados; 0 RFCs/prompts en texto plano |
 | Reproducibilidad | OK | Manifiesto de instalación (README, requirements, env_example) | Presentes en raíz |

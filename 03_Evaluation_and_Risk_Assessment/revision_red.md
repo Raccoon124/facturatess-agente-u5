@@ -1,4 +1,4 @@
-# Revisión de Red · 2026-12-18 18:46
+# Revisión de Red · 2026-12-21 05:34
 
 ## Exposición entrante (`netstat -ano`)
 - Puertos 8000 / 8501 activos: Ninguno (0 puertos expuestos; modelo en proceso)

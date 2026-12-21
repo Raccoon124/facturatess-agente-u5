@@ -1,7 +1,7 @@
 # Revisión de Soberanía y Decisión de Liberación (`SOVEREIGNTY.md`)
 
 **Proyecto:** FacturaTess Local Soberano (`facturatess-agente-u5`)  
-**Responsable:** Alberto Sanchez · **Fecha:** 2026-12-18  
+**Responsable:** Alberto Sanchez · **Fecha:** 2026-12-21  
 **Afirmación evaluada:** *Inferencia local en CPU (`OpenVINO GenAI` en proceso), operación sin red (`offline-capable`) en todas las tareas fiscales definidas y gobierno por política YAML firmada.*
 
 ---
@@ -34,8 +34,8 @@
 ---
 
 ## 3. Verificación de Soberanía y Paquete
-- **Resultado de `python prueba_soberania.py`:** **`PASA (PASS)`** (12 controles verificados, `0` fallas, `0` avisos, corrida fría `12.27 s` y mediana en caliente `3.54 s` con `SinRed` activo e `intentos_salida = 0`).
-- **Paquete reproducible (`python empaquetar.py`):** ZIP `dist/facturatess_soberano_v1.0.0.zip` (`1,703.8 KB`, sin `.env`, sin pesos de modelo ni logs PII) con `sbom.cdx.json` (CycloneDX 1.5) verificado en carpeta temporal limpia.
+- **Resultado de `python prueba_soberania.py`:** **`PASA (PASS)`** (12 controles verificados, `0` fallas, `0` avisos, corrida fría `17.4 s` y mediana en caliente `5.3 s` con `SinRed` activo e `intentos_salida = 0`).
+- **Paquete reproducible (`python empaquetar.py`):** ZIP `dist/facturatess_soberano_v1.0.0.zip` (`573.8 KB`, sin `.env`, sin pesos de modelo ni logs PII) con `sbom.cdx.json` (CycloneDX 1.5) verificado en carpeta temporal limpia.
 
 ---
 
